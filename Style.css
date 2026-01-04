@@ -7,6 +7,7 @@
 body{
    font-family: "Roboto", sans-serif;
    overflow-x: hidden;
+   overflow-y: hidden;
    
 }
 .container {
@@ -41,7 +42,8 @@ nav ul{
 nav ul a {
     color: #fff;
     padding: 20px;
-}#home .content{
+}
+#home .content{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -112,3 +114,51 @@ nav ul a {
         transform: translateY(0px);
     }
 }
+@media (max-width: 900px) {
+    .container {
+        margin: 0 1rem;
+    }
+    nav ul a {
+        padding: 10px;
+    }
+    #home .content{
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 0 0;
+    }
+    .content-text p{
+        width: 100%;
+    }
+    .content-text{
+        margin-bottom: 2rem;
+    }
+    #home .content img{
+        width: 100px;
+        margin-bottom: 10px;
+    }
+    .social{
+        margin: auto;
+        margin-bottom: 50px;
+    }
+    .pepsi-type{
+        margin-top: 45px;
+    }
+}
+@media  (max-width: 600px ) {
+    nav {
+        display: block;
+    }
+    nav .logo{
+        display: block;
+        margin: 0 auto 15px;
+    }
+    nav ul {
+      justify-content: center;
+      gap: 10px;
+    }
+    nav ul a {
+        font-size: 10px;
+    }
+    
+}
+    

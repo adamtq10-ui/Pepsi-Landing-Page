@@ -16,16 +16,19 @@ body{
 }
 a {
     text-decoration: none;
+    font-weight: 900;
+    font-size: 16px;
 }
 ul{
     list-style: none;
+    transform: ease-in-out;
 }
 #home{
     height: 100vh;
     background: #0162be;
     color: #fff;
 }
-nav {
+nav{
     display: flex;
     align-items: center;
     justify-content: space-between;
